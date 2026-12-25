@@ -42628,7 +42628,7 @@ struct retro_core_options_v2 options_ja = {
 /* RETRO_LANGUAGE_KO */
 
 #define CATEGORY_GB_LINK_LABEL_KO "게임 통신"
-#define CATEGORY_GB_LINK_INFO_0_KO NULL
+#define CATEGORY_GB_LINK_INFO_0_KO "게임 통신 (멀티플레이어) 옵션을 설정합니다."
 #define GAMBATTE_GB_COLORIZATION_LABEL_KO "GB 색상화"
 #define GAMBATTE_GB_COLORIZATION_INFO_0_KO "Game Boy 게임을 색상화합니다. '자동'은 최선의(가장 색이 도드라지고 적절한) 팔레트를 선택합니다. 'GBC'는 Game Boy Color에 정의된 팔레트가 있을 경우 해당 팔레트를, 없을 경우 'GBC - 어두운 초록'을 사용합니다. 'SGB'는 Super Game Boy에 정의된 팔레트가 있을 경우 해당 팔레트를, 없을 경우 'SGB - 1A'를 사용합니다. '내장'은 '내장 팔레트' 코어 옵션을 사용합니다. '사용자 정의'는 시스템 디렉토리에서 사용자 정의 팔레트를 불러옵니다."
 #define OPTION_VAL_AUTO_KO "자동"
@@ -43083,11 +43083,11 @@ struct retro_core_options_v2 options_ja = {
 #define GAMBATTE_RUMBLE_LEVEL_LABEL_KO "컨트롤러 진동 강도"
 #define GAMBATTE_RUMBLE_LEVEL_INFO_0_KO "지원되는 게임(Pokemon Pinball, Perfect Dark 등)에서 햅틱 피드백 효과를 활성화합니다."
 #define GAMBATTE_SHOW_GB_LINK_SETTINGS_LABEL_KO "게임 통신 설정 표시"
-#define GAMBATTE_SHOW_GB_LINK_SETTINGS_INFO_0_KO NULL
+#define GAMBATTE_SHOW_GB_LINK_SETTINGS_INFO_0_KO "게임 통신 (멀티플레이어) 설정을 활성화합니다. 주의: 이 설정은 빠른 메뉴를 껐다 켜야 반영됩니다."
 #define GAMBATTE_GB_LINK_MODE_LABEL_KO "게임 통신 모드"
 #define GAMBATTE_GB_LINK_MODE_LABEL_CAT_KO "통신 모드"
-#define GAMBATTE_GB_LINK_MODE_INFO_0_KO NULL
-#define OPTION_VAL_LINK_CABLE_KO NULL
+#define GAMBATTE_GB_LINK_MODE_INFO_0_KO "이 Game Boy가 어떻게 다른 Game Boy에 연결할 지 설정합니다. 연결되지 않음으로 설정 시 통신 포트를 비워둡니다. 하나의 프론트엔드에서 함께 실행 중인 서로 다른 2대의 Game Boy를 연결하려면, 두 코어에서 모두 통신 케이블을 선택하세요. 프론트엔드가 연결이 필요한 경우 무엇을 어디에 연결할지를 알아서 판단하고, 연결이 필요없는 경우 통신 케이블을 연결하지 않습니다. 두 개의 네트워크 모드는 서로 다른 두 개의 프론트엔드를 소켓으로 연결할 때 사용되며, 하나는 서버로, 하나는 클라이언트로 작동합니다."
+#define OPTION_VAL_LINK_CABLE_KO "통신 케이블"
 #define OPTION_VAL_NOT_CONNECTED_KO "연결되지 않음"
 #define OPTION_VAL_NETWORK_SERVER_KO "네트워크 서버"
 #define OPTION_VAL_NETWORK_CLIENT_KO "네트워크 클라이언트"
